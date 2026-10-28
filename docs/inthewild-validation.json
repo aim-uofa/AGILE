@@ -1,0 +1,133 @@
+{
+  "schema_version": 2,
+  "date": "2026-10-29",
+  "sequence": "genhoi_controller1",
+  "status": "workflow_preview_with_tail_tracking_error",
+  "tested_source": {
+    "commit": "c8541cac2390d28e58e0192067dc18e5908f632b",
+    "archive_sha256": "02fbfb9bbe0e95a7d2db926d084e538a76c2d645f31c9b2cfb14cff99d94a1fe",
+    "archive_files_verified": 233,
+    "git_tree_ids": {
+      "preprocessing": "8070fbd64c48dc8377a67a4841c7c3caaf4c10a5",
+      "generation": "e975a854d5ad34fe381b1d48f75dd9d00c5d413a",
+      "optimization": "3cdd8b052f85be340bc7e6e9399ae19880d3f3a2",
+      "scripts": "1d337b43fcc9adf7dd5e60c0cf7f081010579d74",
+      "configs": "2e4d392b75ae7c142d113cca6178f81efe78b353"
+    }
+  },
+  "input": {
+    "source": "Lossless video assembled from all retained RGB samples",
+    "frame_count": 124,
+    "prepared_frame_ids_inclusive": [
+      0,
+      123
+    ],
+    "original_recording_available": false,
+    "original_timing_available": false,
+    "resolution_width_height": [
+      910,
+      512
+    ],
+    "codec": "FFV1",
+    "presentation_fps": 6.0,
+    "decoded_frames_pixel_identical_to_samples": 124
+  },
+  "object_generation": {
+    "method": "Local Hunyuan3D geometry and texture inference from two masked video frames",
+    "reference_frames": {
+      "front": 115,
+      "back": 16
+    },
+    "prior_mesh_reused": false,
+    "removed_degenerate_faces": 2,
+    "watertight_after_cleanup": false,
+    "retained_vertices_and_texture_pixels_unchanged": true
+  },
+  "execution": {
+    "mask_propagation": "SAM2",
+    "preprocessing_stages": [
+      "WiLoR",
+      "hand selection",
+      "MoGe",
+      "hand/depth alignment",
+      "FoundationPose"
+    ],
+    "preprocessing_returncode": 0,
+    "optimization_returncode": 0,
+    "preset": "configs/inthewild.json",
+    "contact_frame": 0,
+    "sampling_interval": 1,
+    "end_frame_exclusive": 124,
+    "optimized_and_exported_frames": 124,
+    "bundle_hashes_and_frame_arrays_verified": true,
+    "viewer_http_status": 200,
+    "cpu_raycast_scored_frames": 124,
+    "saved_diagnostic_preview_frames": [
+      0,
+      31,
+      60,
+      72,
+      73,
+      90,
+      100,
+      123
+    ],
+    "full_textured_video_export": "pending_verification"
+  },
+  "geometry_checks": {
+    "object_max_error_vs_training_points_mm": 4.447804498624377e-05,
+    "object_max_rotation_error_vs_training_points_degrees": 2.3745044277287544e-07,
+    "hand_max_vertex_error_vs_exported_parameters_mm": 7.41909253232825e-05,
+    "thresholds": {
+      "rotation_degrees": 0.001,
+      "geometry_mm": 0.005
+    }
+  },
+  "tracking_quality": {
+    "reference": "SAM2 visible-object masks used as image-space diagnostics. The sequence has no annotated 3D ground truth.",
+    "mean_object_mask_iou_by_frame_range": [
+      {
+        "first": 0,
+        "last_inclusive": 123,
+        "mean": 0.56034
+      },
+      {
+        "first": 0,
+        "last_inclusive": 72,
+        "mean": 0.642025
+      },
+      {
+        "first": 73,
+        "last_inclusive": 123,
+        "mean": 0.443417
+      },
+      {
+        "first": 106,
+        "last_inclusive": 123,
+        "mean": 0.234785
+      }
+    ],
+    "hand_object_separation": {
+      "measurement": "Minimum unsigned distance from a reconstructed hand vertex to the reconstructed object surface",
+      "frame_range_with_min_distance_above_20_mm_inclusive": [
+        104,
+        123
+      ],
+      "last_frame_min_distance_mm": 205.579
+    },
+    "optimization_rasterizer": {
+      "first_frame_with_bin_overflow": 73,
+      "frames_with_logged_warnings": 25,
+      "target_proxy_vertices": 5000,
+      "actual_proxy_vertices": 91533,
+      "actual_proxy_triangles": 183064,
+      "effect_on_trajectory": "The contribution of bin overflow to the observed drift has not been isolated."
+    }
+  },
+  "earlier_three_frame_run": {
+    "record": "inthewild-sample-validation.json",
+    "newly_optimized_frames": 3,
+    "public_textured_frames_rendered": 3,
+    "object_source": "Existing textured mesh"
+  }
+}

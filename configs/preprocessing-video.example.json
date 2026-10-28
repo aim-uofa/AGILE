@@ -1,0 +1,11 @@
+{
+  "mano_model_root": "/ABS/MANO",
+  "wilor_path": "/ABS/WiLoR",
+  "moge_path": "/ABS/MoGe",
+  "foundationpose_path": "/ABS/FoundationPose",
+  "wilor_env": "wilor",
+  "moge_env": "moge",
+  "foundationpose_env": "foundationpose",
+  "optimization_env": "agile-optim",
+  "register_interval": 1
+}

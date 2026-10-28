@@ -1,5 +1,13 @@
 # Release notes
 
+## Unreleased
+
+Added a workflow for reconstructing one hand and a rigid object from a monocular video. It accepts existing masks or SAM2 point prompts, aligns hand estimates to depth, initializes object poses with FoundationPose and tracks the motion with a dedicated optimization preset. The guide covers preparation, optimization, portable export and interactive viewing. [In-the-wild workflow](in-the-wild.md)
+
+Frame preparation preserves source-frame IDs and supplied masks. Preprocessing can resume from a verified stage and rejects ambiguous MANO shape candidates before alignment.
+
+Validation covered optimization, geometry export and viewer loading on all 124 frames of a video reconstructed from retained RGB samples. Object tracking drifted near the end. The separate textured MP4 exporter passed a three-frame check. Full-length textured video export is still unverified. [Validation record](inthewild-validation.json)
+
 ## Available
 
 - Preprocessing, object generation, optimization, evaluation and visualization tools.
@@ -27,4 +35,4 @@ Each of the 18 preprocessed archives now includes all of its sequence inputs. Th
 
 Evaluation uses the available prepared frame range, which can end before the raw video. See [sequence definitions](../configs/ho3d_scenes.json) and the evaluator's frame-coverage records. Keep display meshes separate from optimization proxies.
 
-DexYCB configurations, additional prepared data, an end-to-end in-the-wild video workflow and the retargeting module are planned; see the [roadmap](../README.md#todo).
+DexYCB configurations, additional prepared data and the retargeting module are planned. [Roadmap](../README.md#todo)

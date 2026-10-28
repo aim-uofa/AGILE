@@ -1,6 +1,6 @@
 # Preprocessing
 
-Turn RGB frames, segmentation masks and a generated object mesh into the camera, depth, hand and object estimates consumed by AGILE. The current entry point prepares single-hand HO3D sequences.
+Turn RGB frames, segmentation masks and a generated object mesh into the camera, depth, hand and object estimates consumed by AGILE. Use the HO3D entry point below for benchmark sequences, or the [custom-video workflow](../docs/in-the-wild.md) for your own single-hand recordings.
 
 For the released sequences, [download the prepared data](../optimization/README.md#download-data) and go directly to optimization. This guide is for running preprocessing yourself.
 
@@ -109,6 +109,6 @@ For the released sequences, the [prepared data](../docs/data.md) already include
 
 ## In-the-wild videos
 
-Object generation already accepts frames from your own single-hand videos. The complete custom-video workflow, including frame and mask preparation, preprocessing, contact-frame selection and optimization configurations, is on the [release roadmap](../README.md#todo). The current documented preprocessing and optimization presets target HO3D; no end-to-end in-the-wild example is included yet.
+For your own recording, prepare the RGB frames and either supply hand and object masks or propagate them with SAM2. Then run `preprocessing.preprocess_video` with the selected object mesh. It aligns the WiLoR hand to MoGe depth, initializes object poses with FoundationPose and checks the prepared directory before optimization. [In-the-wild workflow](../docs/in-the-wild.md)
 
 [Back to the project overview](../README.md)

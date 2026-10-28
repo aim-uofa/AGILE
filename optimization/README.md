@@ -59,6 +59,10 @@ To regenerate a released sequence, follow the [preprocessing guide](../preproces
 
 ## Run optimization
 
+For a custom video, pass the prepared sequence directory and a contact frame to `optimization.run_video`. It loads the [in-the-wild preset](../configs/inthewild.json) by default. [Custom-video optimization and viewing](../docs/in-the-wild.md#5-optimize-and-view)
+
+The commands below use the released HO3D configuration.
+
 First inspect the effective configuration without loading CUDA modules:
 
 ```bash

@@ -91,7 +91,9 @@ cd AGILE
 
 To view completed reconstructions without running optimization, follow [download and visualize results](docs/ho3d-results.md#download-and-visualize). Downloads are public and do not require a Hugging Face account.
 
-To prepare your own inputs, provide RGB frames and hand/object masks, [choose a generation route](generation/README.md#choose-a-route), then follow the [HO3D preprocessing guide](preprocessing/README.md). Generation accepts user-supplied frames; a complete in-the-wild video workflow with dedicated configurations and examples is planned. Generation uses Conda and provides `doctor`, `generate`, `status` and `resume` commands for setup and execution. See [release notes](docs/release-notes.md) for updates and [third-party notices](THIRD_PARTY_NOTICES.md) for dependencies.
+**Reconstruct your own video.** Start with a monocular recording of one hand interacting with a rigid object. Prepare the frames and masks, generate or supply a textured object mesh, and follow the reconstruction through to the interactive viewer. [In-the-wild workflow](docs/in-the-wild.md)
+
+Generation uses Conda and provides `doctor`, `generate`, `status` and `resume` commands. See the [release notes](docs/release-notes.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## TODO
 
@@ -99,9 +101,9 @@ To prepare your own inputs, provide RGB frames and hand/object masks, [choose a 
 - [x] Release evaluation, result packaging and visualization tools.
 - [x] Release HO3D configurations, preprocessed inputs and generated object assets.
 - [x] Release validated HO3D optimized reconstructions and per-sequence metrics.
+- [x] Release the [in-the-wild video workflow](docs/in-the-wild.md) with frame and mask preparation, hand/depth alignment, object pose initialization and an optimization preset.
 - [ ] Release DexYCB optimization and evaluation configurations.
 - [ ] Release DexYCB preprocessed inputs and generated object assets.
-- [ ] Release the in-the-wild video workflow, including frame and mask preparation, hand/depth alignment, object initialization, optimization configurations and an end-to-end example.
 - [ ] Release the retargeting module with documentation and examples.
 
 ## License

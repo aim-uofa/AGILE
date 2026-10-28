@@ -1,5 +1,6 @@
 """Input contracts for the single-hand release."""
 from pathlib import Path
+from math import prod
 
 
 def single_hand_mask_directory(mask_root):
@@ -16,4 +17,7 @@ def require_one_hand_axis(array, name):
     """Validate an explicit (frames, hands, ...) tensor without discarding hands."""
     if array.ndim < 3 or array.shape[1] != 1:
         raise ValueError(f'{name} must contain exactly one selected hand on axis 1; received shape {array.shape}')
+    if name == 'mano_betas' and (array.shape[-1] != 10 or prod(array.shape[2:]) != 10):
+        raise ValueError(f'mano_betas must contain exactly 10 shape coefficients per selected hand; '
+                         f'received shape {array.shape}. Resolve the source hand selection; do not flatten or truncate extra candidates.')
     return array

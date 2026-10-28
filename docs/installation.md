@@ -15,6 +15,7 @@ Run commands from this directory and replace `/ABS/...` with your own absolute p
 | Reconstruct, evaluate or visualize HO3D | [Optimization environment](#optimization-environment). MANO and DINO are needed for optimization; evaluation needs MANO and original HO3D ground truth. Viewing saved geometry needs neither. |
 | Generate a new object | Separate [generation environment](../generation/README.md#install-with-conda); install the CUDA worker only for model-based geometry. |
 | Prepare a raw sequence | Optimization environment plus the three [preprocessing tools](../preprocessing/README.md#dependencies). Skip this when using the released inputs. |
+| Reconstruct your own video | [Custom-video workflow](in-the-wild.md); optionally add a separate SAM2 Conda environment for mask propagation. |
 
 ## Download-only environment
 
