@@ -41,3 +41,9 @@ dist/
 /hf-staging/
 *.tar
 *.tar.gz
+
+# Local release verification reports
+/docs/validation.json
+/docs/entrypoint-checks.json
+/docs/inthewild-sample-validation.json
+/docs/inthewild-validation.json

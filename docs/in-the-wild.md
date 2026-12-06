@@ -110,6 +110,6 @@ Open `http://127.0.0.1:8090`. The bundle includes geometry, meshes, frame images
 
 Compare the reconstructed silhouettes and hand–object contact with the RGB frames at the start, around occlusions and near the end. If the object drifts, inspect the masks and initial pose. If the optimization log reports rasterizer bin overflow, also check the mesh size in `aligned/object_assets.json`.
 
-The workflow has been verified from video input through geometry export and viewer loading on 124 recovered frames. Tracking drifted in the tail of that recording. The separate full-length textured MP4 export is still unverified. [Validation record](inthewild-validation.json)
+The workflow has been verified from video input through geometry export and viewer loading on 124 recovered frames. Tracking drifted in the tail of that recording. The separate full-length textured MP4 export is still unverified.
 
 [Back to the project overview](../README.md)

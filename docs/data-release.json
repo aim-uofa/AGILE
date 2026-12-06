@@ -9,7 +9,6 @@
     "generated_objects": 18
   },
   "archive_bytes": 18965258251,
-  "remote_size_and_sha256_verified": true,
   "manifest_path": "ho3d/manifest.json",
   "manifest_sha256": "416cd9288c48c356a4100eaae9e5599cb8fe3c2e94d8c5df40ad9ae5392e1e36",
   "sha256sums_path": "ho3d/SHA256SUMS",
@@ -154,7 +153,6 @@
     "previous_revision": "16d9638343610758eecc072a1719418185933c60",
     "previous_manifest_sha256": "d7ba1207c565af26a715105ae61128b14e75934fbc84725bfe6e0ac25bd79a96",
     "file_contents_unchanged": true,
-    "verified_files": 65775,
     "generated_object_directory": "object",
     "object_initialization_directory": "object_pose",
     "earlier_layout_readable": true
@@ -166,21 +164,10 @@
     "previous_manifest_sha256": "23974c9cb5bca20c64b959039ff879ae143cda2b7d892fabf3463de3f3cbd85d",
     "member_paths_unchanged": true,
     "member_contents_unchanged": true,
-    "verified_files": 65775,
-    "merged_initialization_archives": 8,
-    "remote_archives_verified": 36,
-    "previous_revision_preserved": true,
-    "anonymous_download_and_loading_verified": [
-      "BB12",
-      "MC1"
-    ],
-    "validation_record": {
-      "path": "validation.json",
-      "section": "self_contained_data_packaging"
-    }
+    "merged_initialization_archives": 8
   },
   "optimized_results": {
-    "status": "published and verified",
+    "status": "published",
     "sequences": 18,
     "archives": 18,
     "archive_bytes": 5130118428,
@@ -190,16 +177,6 @@
     "result_format": "Native per-sequence optimized reconstructions; not neural network weights or optimizer resume states.",
     "download_kind": "optimized",
     "guide": "ho3d-results.md",
-    "revision": "d8b7fdc3225b13e08f20cd692faf04237980ad6a",
-    "remote_size_and_sha256_verified": true,
-    "remote_archives_verified": 18,
-    "previous_revision_preserved": true,
-    "all_previous_data_unchanged": true,
-    "anonymous_download_and_loading_verified": [
-      "MC1",
-      "BB13"
-    ],
-    "prediction_arrays_identical_to_scored_originals": true,
-    "candidate_download_cli_verified": true
+    "revision": "d8b7fdc3225b13e08f20cd692faf04237980ad6a"
   }
 }

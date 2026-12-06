@@ -127,5 +127,3 @@ PYTHONPATH=generation/src python -m pytest generation/tests
 ```
 
 The complete generation test suite includes the optional MCP interface, so its test installation includes the `agent` extra. Ordinary CLI use does not require it.
-
-See [validation.json](validation.json) for recorded tests and end-to-end validation status.

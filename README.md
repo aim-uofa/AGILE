@@ -58,7 +58,7 @@ The modules can be used together or independently. Start with the released prepa
 
 The AGILE code is available in this repository. Prepared data, generated assets and optimized reconstructions are hosted on [Hugging Face](https://huggingface.co/datasets/Chrisss/AGILE).
 
-The current data release includes **HO3D configurations, preprocessed inputs and generated objects for 18 sequences**. The downloader retrieves the matching components for each sequence and verifies their checksums, so you can start optimization without running preprocessing or generation. Additional dataset configurations and prepared results will be released progressively. See [prepared data](docs/data.md) for sequence combinations and the [data manifest](docs/data-release.json) for checksums.
+The current data release includes **HO3D configurations, preprocessed inputs and generated objects for 18 sequences**. The downloader retrieves the matching components for each sequence and verifies their checksums, so you can start optimization without running preprocessing or generation. Additional dataset configurations and prepared results will be released progressively. See [prepared data](docs/data.md) for sequence combinations and [data release metadata](docs/data-release.json) for pinned revisions and manifest checksums.
 
 **Optimized results for all 18 HO3D sequences** are also available. These sequence checkpoints contain the reconstructed hands, object poses and scale, meshes, camera data and evaluation metrics, ready for visualization and downstream use. See [download and evaluate results](docs/ho3d-results.md).
 

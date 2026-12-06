@@ -30,9 +30,9 @@ Keep each sequence's mesh, poses, hand estimates and camera data together. The g
 
 The release contains the prepared frame ranges used by the experiments. Some original videos extend beyond these ranges; `end_frame=-1` uses all available prepared frames. [Sequence inputs](ho3d-inputs.json) records contact frames, archive combinations and prepared/raw frame counts.
 
-For a reproducible download, pass `--revision COMMIT` using the revision recorded in [data-release.json](data-release.json). The former eight small initialization archives are now included in their matching preprocessed archives. This packaging change preserves every extracted file path and byte, selected component and frame range. Older releases remain available by revision, and the manifest-based downloader can still read them. Historical validation records retain the exact revision used by each run.
+For a reproducible download, pass `--revision COMMIT` using the revision recorded in [data-release.json](data-release.json). The former eight small initialization archives are now included in their matching preprocessed archives. This packaging change preserves every extracted file path and byte, selected component and frame range. Older releases remain available by revision, and the downloader can still read them.
 
-Input identity alone does not specify a benchmark: results also depend on the optimization code, configuration and evaluation coverage. See [validation records](validation.json) for the tested versions and scope.
+For the code revisions, frame coverage and evaluation protocol behind the published scores, see [HO3D results and evaluation](ho3d-results.md#results-and-evaluation).
 
 For loader development or custom data preparation, see the [input file reference](data-layout.md).
 
